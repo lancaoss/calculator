@@ -1,0 +1,33 @@
+# Visual Studio
+.vs/
+Debug/
+Release/
+x64/
+x86/
+
+# Intermediate files
+*.obj
+*.pch
+*.idb
+*.ilk
+*.ipch
+*.tlog
+*.log
+*.pdb
+
+# Generated executables
+*.exe
+*.dll
+*.exp
+
+# Visual Studio user files
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+
+# Qt generated files
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
